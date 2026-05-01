@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artful Layers by Atira — Dot Mandala & Modern Textured Art</title>
+    <meta name="description" content="Handcrafted dot mandala and modern textured artworks by Atira. Creating calm on canvas — custom art commissions from Belgaum, India.">
+    <meta name="keywords" content="dot mandala, mandala art, textured art, canvas art, modern art, custom art, Belgaum artist, Atira">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Floating particles -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-brand">
+            <span class="brand-icon">✿</span>
+            <span class="brand-text">Artful Layers</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#collections" class="nav-link">Collections</a></li>
+            <li><a href="#process" class="nav-link">Process</a></li>
+            <li><a href="#contact" class="nav-link">Commission</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">✨ Creating Calm on Canvas</div>
+            <h1 class="hero-title">
+                <span class="title-line title-line-1">Artful Layers</span>
+                <span class="title-line title-line-2">by <em>Atira</em></span>
+            </h1>
+            <p class="hero-subtitle">Handcrafted Dot Mandala & Modern Textured Artworks</p>
+            <div class="hero-actions">
+                <a href="#gallery" class="btn btn-primary">
+                    <span>Explore Works</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-outline">Commission Art</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-col">
+                    <div class="about-image-wrapper">
+                        <img src="images/mandala-1.png" alt="Dot Mandala Artwork by Atira" class="about-image">
+                        <div class="about-image-accent"></div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="15">0</span>
+                            <span class="stat-label">Artworks</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="191">0</span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number special">∞</span>
+                            <span class="stat-label">Passion</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text-col">
+                    <span class="section-tag">The Artist</span>
+                    <h2 class="section-title">Every Dot<br>Tells a Story</h2>
+                    <p class="about-description">
+                        Behind every mandala lies hours of meditative precision — each dot placed with intention, 
+                        each layer building upon the last to create something truly mesmerizing. Based in <strong>Belgaum, India</strong>, 
+                        Atira transforms blank canvases into serene masterpieces that radiate calm and beauty.
+                    </p>
+                    <p class="about-description">
+                        Specializing in <strong>Dot Mandala Art</strong> and <strong>Modern Textured Artworks</strong>, 
+                        each piece is a unique expression of creativity — from the intricate precision of metallic dots 
+                        to the organic flow of textured paint. Every artwork is a meditation in patience and artistry.
+                    </p>
+                    <div class="about-tags">
+                        <span class="tag">Dot Mandala</span>
+                        <span class="tag">Modern Art</span>
+                        <span class="tag">Textured Artworks</span>
+                        <span class="tag">Custom Orders</span>
+                    </div>
+                    <a href="https://www.instagram.com/the.serene.artistry/" target="_blank" rel="noopener" class="instagram-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        <span>@the.serene.artistry</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured<br>Artworks</h2>
+                <p class="section-subtitle">Each piece is a unique, handcrafted meditation on canvas</p>
+            </div>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All Works</button>
+                <button class="filter-btn" data-filter="mandala">Dot Mandala</button>
+                <button class="filter-btn" data-filter="texture">Textured Art</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="mandala" data-aos="fade-up">
+                    <div class="gallery-card">
+                        <img src="images/mandala-1.png" alt="Pink & Gold Dot Mandala on Black Canvas" loading="lazy">
+                        <div class="gallery-card-overlay">
+                            <span class="card-category">Dot Mandala</span>
+                            <h3 class="card-title">Celestial Bloom</h3>
+                            <p class="card-desc">Pink, magenta & gold metallic dots on black canvas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="mandala" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-card">
+                        <img src="images/mandala-2.png" alt="Turquoise & Silver Dot Mandala" loading="lazy">
+                        <div class="gallery-card-overlay">
+                            <span class="card-category">Dot Mandala</span>
+                            <h3 class="card-title">Ocean Serenity</h3>
+                            <p class="card-desc">Turquoise, teal & silver on navy blue canvas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item large" data-category="texture" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-card">
+                        <img src="images/texture-1.png" alt="Modern Textured Art in Cream and Gold" loading="lazy">
+                        <div class="gallery-card-overlay">
+                            <span class="card-category">Textured Art</span>
+                            <h3 class="card-title">Golden Whispers</h3>
+                            <p class="card-desc">Cream & ivory impasto with gold leaf accents</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="mandala" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-card">
+                        <img src="images/mandala-3.png" alt="Gold and Copper Dot Mandala" loading="lazy">
+                        <div class="gallery-card-overlay">
+                            <span class="card-category">Dot Mandala</span>
+                            <h3 class="card-title">Ember Radiance</h3>
+                            <p class="card-desc">Gold, copper & amber metallic dots on black</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="texture" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gallery-card">
+                        <img src="images/texture-2.png" alt="Textured Earth Tones Canvas Art" loading="lazy">
+                        <div class="gallery-card-overlay">
+                            <span class="card-category">Textured Art</span>
+                            <h3 class="card-title">Earth Contours</h3>
+                            <p class="card-desc">Sand & warm brown organic textured forms</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections section" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Collections</span>
+                <h2 class="section-title">Curated<br>Collections</h2>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card" data-aos="fade-right">
+                    <div class="collection-bg" style="background-image: url('images/mandala-2.png')"></div>
+                    <div class="collection-content">
+                        <span class="collection-icon">🌀</span>
+                        <h3 class="collection-title">Dot Mandalas</h3>
+                        <p class="collection-desc">Intricate dot patterns on circular canvases — each a meditation in precision and beauty. Vibrant metallic hues on dark backgrounds.</p>
+                        <span class="collection-count">Sacred Geometry Series</span>
+                    </div>
+                </div>
+                <div class="collection-card" data-aos="fade-left">
+                    <div class="collection-bg" style="background-image: url('images/texture-1.png')"></div>
+                    <div class="collection-content">
+                        <span class="collection-icon">🖌️</span>
+                        <h3 class="collection-title">Textured Artworks</h3>
+                        <p class="collection-desc">Modern minimalist canvases with thick impasto textures — organic forms in natural tones that catch the light and create depth.</p>
+                        <span class="collection-count">Contemporary Texture Series</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Behind the Art</span>
+                <h2 class="section-title">The Creative<br>Process</h2>
+                <p class="section-subtitle">From blank canvas to mesmerizing masterpiece</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step" data-aos="fade-up">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Conceptualize</h3>
+                        <p>Every piece begins with inspiration — from sacred geometry to nature's patterns. Colors and compositions are carefully planned.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Prepare the Canvas</h3>
+                        <p>The canvas is primed and base-coated. For mandalas, the center point is established, ready for concentric layers of detail.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Layer by Layer</h3>
+                        <p>Each dot is placed with meditative precision. Metallic paints are layered to catch light from every angle, building depth and dimension.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Final Touch</h3>
+                        <p>Finishing details are added, the piece is sealed for longevity, and photographed to capture every shimmering detail.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial / Quote Section -->
+    <section class="quote-section section">
+        <div class="container">
+            <div class="quote-card" data-aos="zoom-in">
+                <div class="quote-marks">"</div>
+                <blockquote class="quote-text">
+                    Art is not what you see, but what you make others see. Every dot I place is a moment of calm I share with the world.
+                </blockquote>
+                <cite class="quote-author">— Atira, The Serene Artistry</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Commission<br>Your Art</h2>
+                    <p class="contact-desc">
+                        Looking for a unique piece for your space? Whether it's a custom dot mandala or a modern textured canvas, 
+                        every commission is crafted with love and intention — just for you.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <strong>Studio Location</strong>
+                                <span>Belgaum, Karnataka, India</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <strong>DM for Custom Orders</strong>
+                                <a href="https://www.instagram.com/the.serene.artistry/" target="_blank" rel="noopener">@the.serene.artistry</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/the.serene.artistry/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="artType" name="artType" required>
+                                <option value="" disabled selected>What interests you?</option>
+                                <option value="mandala">Dot Mandala</option>
+                                <option value="texture">Textured Artwork</option>
+                                <option value="custom">Custom Commission</option>
+                                <option value="other">Other Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Tell me about your vision</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Inquiry</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-icon">✿</span>
+                    <span class="brand-text">Artful Layers by Atira</span>
+                </div>
+                <p class="footer-tagline">Creating Calm on Canvas ✨</p>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Commission</a>
+                    <a href="https://www.instagram.com/the.serene.artistry/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Artful Layers by Atira. All rights reserved.</p>
+                    <p class="footer-love">Made with 🎨 & ❤️</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
